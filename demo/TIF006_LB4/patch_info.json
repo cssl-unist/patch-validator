@@ -1,0 +1,6 @@
+{
+		"patched_file":  "libtiff/tif_pixarlog.c",
+		"patched_func_name": "PixarLogClose",
+		"tail_c": "-DHAVE_CONFIG_H -I${WORK_DIR}/project/klee/libtiff -I${WORK_DIR}/project/libtiff -I${WORK_DIR}/project/klee/config -I${WORK_DIR}/project/klee/port -I${WORK_DIR}/project/libtiff -I${WORK_DIR}/project/port -DTIFF_DISABLE_DEPRECATED -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__ -I${WORK_DIR}/project_specific_lib/",
+		"tail_p": "-DHAVE_CONFIG_H -I${WORK_DIR}/project/klee/libtiff -I${WORK_DIR}/project/libtiff -I${WORK_DIR}/project/klee/config -I${WORK_DIR}/project/klee/port -I${WORK_DIR}/project/libtiff -I${WORK_DIR}/project/port -DTIFF_DISABLE_DEPRECATED -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__ -I${WORK_DIR}/project_specific_lib/"
+}

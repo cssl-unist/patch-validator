@@ -1,0 +1,2 @@
+fun:inflate*=uninstrumented
+fun:deflate*=uninstrumented

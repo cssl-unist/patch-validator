@@ -1,0 +1,16 @@
+# git 메타데이터 (빌드 컨텍스트에서 제외, 187M 가량)
+.git
+**/.git
+
+# 호스트에서 생성된 빌드 산출물 제외
+#   - CMakeCache.txt 에 호스트 절대경로가 박혀 있어 컨테이너 빌드를 깨뜨림
+#   - 컨테이너 안에서 처음부터 다시 빌드한다
+build/
+src/klee/build/
+src/sanitizer/LowFat/build/
+
+# klee-uclibc 의 빌드 산출물 (configure/make 가 컨테이너에서 재생성)
+klee-uclibc/*.o
+klee-uclibc/lib/
+klee-uclibc/.config
+

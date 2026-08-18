@@ -1,0 +1,5 @@
+subject=$1
+test=$2
+$subject $test
+
+exit 0

@@ -1,0 +1,6 @@
+{
+		"patched_file":  "bfd/dwarf2.c",
+		"patched_func_name": "decode_line_info",
+		"tail_c": "-DHAVE_CONFIG_H -I${WORK_DIR}/project/klee/bfd -I${WORK_DIR}/project/bfd -I${WORK_DIR}/project/include -DHAVE_x86_64_elf64_vec -DHAVE_i386_elf32_vec -DHAVE_iamcu_elf32_vec -DHAVE_x86_64_elf32_vec -DHAVE_i386_aout_linux_vec -DHAVE_i386_pei_vec -DHAVE_x86_64_pei_vec -DHAVE_l1om_elf64_vec -DHAVE_k1om_elf64_vec -DHAVE_elf64_le_vec -DHAVE_elf64_be_vec -DHAVE_elf32_le_vec -DHAVE_elf32_be_vec -DHAVE_plugin_vec -I${WORK_DIR}/project/zlib -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__",
+		"tail_p": "-DHAVE_CONFIG_H -I${WORK_DIR}/project/klee/bfd -I${WORK_DIR}/project/bfd -I${WORK_DIR}/project/include -DHAVE_x86_64_elf64_vec -DHAVE_i386_elf32_vec -DHAVE_iamcu_elf32_vec -DHAVE_x86_64_elf32_vec -DHAVE_i386_aout_linux_vec -DHAVE_i386_pei_vec -DHAVE_x86_64_pei_vec -DHAVE_l1om_elf64_vec -DHAVE_k1om_elf64_vec -DHAVE_elf64_le_vec -DHAVE_elf64_be_vec -DHAVE_elf32_le_vec -DHAVE_elf32_be_vec -DHAVE_plugin_vec -I${WORK_DIR}/project/zlib -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__"
+}

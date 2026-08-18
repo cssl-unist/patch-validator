@@ -1,0 +1,6 @@
+{
+		"patched_file":  "libtiff/tif_jpeg.c",
+		"patched_func_name": "JPEGSetupEncode",
+		"tail_c": "-DHAVE_CONFIG_H -I/home/host/patch-validator/demo/libtiff-5321/project_specific_lib/ -I${WORK_DIR}/project/tools -I${WORK_DIR}/project/libtiff -I${WORK_DIR}/project/klee/libtiff -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__",
+		"tail_p": "-DHAVE_CONFIG_H -I/home/host/patch-validator/demo/libtiff-5321/project_specific_lib/ -I${WORK_DIR}/project/tools -I${WORK_DIR}/project/libtiff -I${WORK_DIR}/project/klee/libtiff -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__"
+}

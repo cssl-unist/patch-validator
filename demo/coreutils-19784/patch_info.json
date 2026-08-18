@@ -1,0 +1,6 @@
+{
+		"patched_file":  "src/make-prime-list.c",
+		"patched_func_name": "main",
+		"tail_c": "-DHAVE_CONFIG_H -I${WORK_DIR}/project_specific_lib/ -I${WORK_DIR}/project/klee/lib -I${WORK_DIR}/project/lib -I${WORK_DIR}/project/src -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__",
+		"tail_p": "-DHAVE_CONFIG_H -I${WORK_DIR}/project_specific_lib/ -I${WORK_DIR}/project/klee/lib -I${WORK_DIR}/project/lib -I${WORK_DIR}/project/src -g -D__NO_STRING_INLINES -D_FORTIFY_SOURCE=0 -U__OPTIMIZE__"
+}

@@ -1,0 +1,5 @@
+binary=$1
+test=$2
+crash_line=$3
+
+klee --libc=uclibc --posix-runtime --external-calls=all --crash-line=$crash_line ${binary} -i ${test} temp

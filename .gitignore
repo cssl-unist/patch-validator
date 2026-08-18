@@ -1,0 +1,13 @@
+build/
+!demo/**/build/
+infra/z3/
+temp/
+*.pyc
+
+**/.idea/
+
+**/cmake-build-debug/
+benchmark/*/project
+
+**/.DS_Store
+venv
